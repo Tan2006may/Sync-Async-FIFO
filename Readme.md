@@ -48,5 +48,5 @@ Timing is for internal register-to-register paths; I/O timing depends on the boa
 ├── constraints/
 │   ├── syncFIFO.xdc
 │   └── async_fifo.xdc
-└── images/           # Vivado report screenshots
+└── images/          # Vivado report screenshots
 ```
